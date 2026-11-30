@@ -11,4 +11,7 @@ public class FileOperations {
     private static final String TRIPS_PATH = "\\trips.csv";
     private static final String VEHICLES_PATH = "\\vehicles.csv";
 
+    public static void getFilesOnStart() {
+        
+    }
 }
